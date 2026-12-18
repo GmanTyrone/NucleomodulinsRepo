@@ -34,6 +34,7 @@ All entries are **experimentally validated** or are homologues of experimentally
 - Import route is unknown for most entries.
 - 38 identifiers are legacy NCBI GI numbers (`identifier_type = legacy_ncbi_gi`); the matching sequences are provided in `proteins/`.
 - The list is a literature collection and is biased toward well-studied pathogens.
+- Most papers objective was to understand the effects of the proteins not the nuclear localization mechanism.
 
 ## Opening the files
 
