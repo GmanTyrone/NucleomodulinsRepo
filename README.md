@@ -10,11 +10,11 @@ All entries are **experimentally validated** or are homologues of experimentally
 | File | Contents |
 |---|---|
 | `nucleomodulins.tsv` | Main table, one row per protein (columns described in `data_dictionary.tsv`). |
-| `nls_ranges.tsv` | One row per NLS range, with numeric `start` and `end` columns. Use this if you need machine-readable positions. |
+| `nls_ranges.tsv` | One row per NLS range, with numeric `start` and `end` columns. Use this if you need machine-readable positions.  It also contains the sequences motifs but not for all |
 | `data_dictionary.tsv` | Definition and allowed values for every column. |
 | `proteins/` | One FASTA file per protein, named `<accession>.fasta`. Residue positions in the tables refer to these sequences. |
 
-## What is in the table
+## Tables contents
 
 - 72 proteins have an NLS range (66 short motifs, 6 longer mapped regions, 0 short range without a recorded sequence).
 - NLS evidence: 9 experimental, 1 predicted then confirmed, 46 predicted only, 16 range given without a stated evidence type, 80 with no NLS information. This pertains to the NLS not the nuclear localization evidence, which all have or is inferred by homology.
@@ -30,15 +30,14 @@ All entries are **experimentally validated** or are homologues of experimentally
 ## Limitations
 
 - Localization claims are taken from the cited papers; individual experiments were not re-done or independently re-verified.
-- Host system and experimental method (microscopy, fractionation, etc.) are not yet recorded as columns, and they differ between studies (human cells, other animal cells, yeast).
-- Import route is unknown for most entries.
+- Host system and experimental method (microscopy, fractionation, etc.) are not yet recorded as columns, and they differ between studies but all are: human cells, other animal cells or yeast.
+- Import route is unknown for most entries. Most papers objective was to understand the effects of the proteins not the nuclear localization mechanism.
 - 38 identifiers are legacy NCBI GI numbers (`identifier_type = legacy_ncbi_gi`); the matching sequences are provided in `proteins/`.
 - The list is a literature collection and is biased toward well-studied pathogens.
-- Most papers objective was to understand the effects of the proteins not the nuclear localization mechanism.
 
 ## Opening the files
 
-The files are tab-separated UTF-8 text. **Do not open them directly in Excel**: it converts residue ranges such as `3-13` into dates. In Excel, use Data > From Text/CSV and set the `nls_ranges` column to Text, or use the numeric `start`/`end` columns in `nls_ranges.tsv`.
+The files are tab-separated UTF-8 text. **Do not open them directly in Excel**: it is a known problem that excel converts residue ranges such as `3-13` into dates. In Excel, use Data > From Text/CSV and set the `nls_ranges` column to Text, or use the numeric `start`/`end` columns in `nls_ranges.tsv`.
 
 ## References
 
