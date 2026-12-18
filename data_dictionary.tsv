@@ -1,0 +1,21 @@
+column	description	allowed_values_or_format
+accession	Sequence identifier. Matches the file name proteins/<accession>.fasta.	text
+identifier_type	What kind of identifier the accession is. legacy_ncbi_gi = an old NCBI GI number written gi_<number> (NCBI no longer uses GI numbers; the sequence is provided in proteins/); locus_tag = a genome locus tag; other = a project-specific name.	uniprot | refseq_protein | genbank_protein | legacy_ncbi_gi | locus_tag | other
+protein_name	Protein or gene name as used in the source paper(s).	text
+organism	Organism string exactly as curated (may include strain).	text
+species	Genus and species parsed from organism.	text
+strain_or_variant	Strain, serovar or variant text parsed from organism (may be blank).	text
+nls_ranges	Residue range(s) of the NLS or mapped nuclear-targeting region: start-end, 1-based, inclusive, numbered on the sequence in proteins/<accession>.fasta. Several ranges are separated by ';'. Blank if none reported.	e.g. 225-230 or 108-111;300-305
+nls_sequences	Amino-acid sequence(s) of the NLS, in the same order as nls_ranges. Blank for region-type ranges.	text
+nls_range_type	What nls_ranges describes: motif = a short NLS with its sequence; region = a longer mapped domain/terminus (no sequence listed); motif_sequence_missing = short range whose sequence is not recorded; none = no range reported.	none | motif | region | motif_sequence_missing
+nls_architecture	Architecture of the NLS when stated in the source.	monopartite | bipartite | multipartite | unspecified
+nls_canonical	Whether the source calls the NLS canonical (classical importin-recognised type) or not.	canonical | non_canonical | unspecified
+nls_evidence	Evidence for the NLS itself (not for nuclear localization): experimental = shown by mutation/deletion; predicted = software prediction only; predicted_then_confirmed = predicted, then tested; unspecified = a range is given but the source text does not say how; none_reported = no NLS information.	experimental | predicted | predicted_then_confirmed | unspecified | none_reported
+import_route	Nuclear import route when reported. unknown means not reported, not that no route exists.	importin_alpha | importin_beta | importin_beta_RanGTP | importin_independent | importin_independent_RaDAR | passive_diffusion | passive_diffusion_or_piggyback | piggyback_host_partner | active_transport_unspecified | other | unknown
+region_hint	N- or C-terminal location mentioned in the source text.	N-terminal | C-terminal | blank
+localization_evidence	Basis for listing the protein as nuclear. experimental_curator_asserted = the cited work reports nuclear localization (not re-verified by the curator); homolog_inferred = listed because of a close homolog with experimental evidence.	experimental_curator_asserted | homolog_inferred
+curation_status	accepted = included as curated; homolog_inferred = included by homology.	accepted | homolog_inferred
+reference_doi	DOI of the main supporting paper (blank if the reference is not a DOI).	DOI
+reference_type	Kind of reference.	doi | thesis_or_url
+reference_url_or_id	URL or other identifier when the reference is not a DOI (e.g. a thesis).	text
+source_mechanism_text	The original free-text mechanism note from the curation spreadsheet, kept for traceability.	text
