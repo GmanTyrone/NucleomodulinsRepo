@@ -17,7 +17,7 @@ All entries are **experimentally validated** or are homologues of experimentally
 ## What is in the table
 
 - 72 proteins have an NLS range (66 short motifs, 6 longer mapped regions, 0 short range without a recorded sequence).
-- NLS evidence: 9 experimental, 1 predicted then confirmed, 46 predicted only, 16 range given without a stated evidence type, 80 with no NLS information. This pertains to the NLS not the nuclear localization evidence, which all have.
+- NLS evidence: 9 experimental, 1 predicted then confirmed, 46 predicted only, 16 range given without a stated evidence type, 80 with no NLS information. This pertains to the NLS not the nuclear localization evidence, which all have or is inferred by homology.
 - Import route is reported for 22 proteins; for the other 130 it is unknown (not reported).
 - 10 entries are included by homology to a protein with experimental evidence (`localization_evidence = homolog_inferred`).
 
@@ -39,8 +39,6 @@ All entries are **experimentally validated** or are homologues of experimentally
 ## Opening the files
 
 The files are tab-separated UTF-8 text. **Do not open them directly in Excel**: it converts residue ranges such as `3-13` into dates. In Excel, use Data > From Text/CSV and set the `nls_ranges` column to Text, or use the numeric `start`/`end` columns in `nls_ranges.tsv`.
-
-## Citation
 
 ## References
 
