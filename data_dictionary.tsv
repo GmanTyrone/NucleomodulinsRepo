@@ -6,8 +6,8 @@ organism	Organism string exactly as curated (may include strain).	text
 species	Genus and species parsed from organism.	text
 strain_or_variant	Strain, serovar or variant text parsed from organism (may be blank).	text
 nls_ranges	Residue range(s) of the NLS or mapped nuclear-targeting region: start-end, 1-based, inclusive, numbered on the sequence in proteins/<accession>.fasta. Several ranges are separated by ';'. Blank if none reported.	e.g. 225-230 or 108-111;300-305
-nls_sequences	Amino-acid sequence(s) of the NLS, in the same order as nls_ranges. Blank for region-type ranges.	text
-nls_range_type	What nls_ranges describes: motif = a short NLS with its sequence; region = a longer mapped domain/terminus (no sequence listed); motif_sequence_missing = short range whose sequence is not recorded; none = no range reported.	none | motif | region | motif_sequence_missing
+nls_sequences	Amino-acid sequence(s) of the NLS, in the same order as nls_ranges. Left blank for long mapped regions (more than about 40 residues); the sequence of every range is in nls_ranges.tsv.	text
+nls_range_type	What nls_ranges describes: motif = a short NLS with its sequence; region = a longer mapped domain/terminus (sequence only in nls_ranges.tsv); motif_sequence_missing = short range whose sequence is not recorded; none = no range reported.	none | motif | region | motif_sequence_missing
 nls_architecture	Architecture of the NLS when stated in the source.	monopartite | bipartite | multipartite | unspecified
 nls_canonical	Whether the source calls the NLS canonical (classical importin-recognised type) or not.	canonical | non_canonical | unspecified
 nls_evidence	Evidence for the NLS itself (not for nuclear localization): experimental = shown by mutation/deletion; predicted = software prediction only; predicted_then_confirmed = predicted, then tested; unspecified = a range is given but the source text does not say how; none_reported = no NLS information.	experimental | predicted | predicted_then_confirmed | unspecified | none_reported
